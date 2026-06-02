@@ -1,0 +1,7 @@
+langchain-core
+langchain-huggingface
+langgraph
+ddgs
+sqlalchemy
+python-dotenv
+langchain-community

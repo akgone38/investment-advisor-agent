@@ -1,0 +1,28 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Environment Variables (CRITICAL: Prevents your API keys from being leaked)
+.env
+
+# Local Database Files
+*.db
+*.sqlite3
+stocks.db
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
